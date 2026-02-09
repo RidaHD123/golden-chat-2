@@ -1,0 +1,9 @@
+{
+  "name": "Golden Chat",
+  "description": "A luxurious, feature-rich messaging and collaboration app with a gold-and-black theme, integrating top features from WhatsApp, Telegram, and WeChat with AI-powered enhancements.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
